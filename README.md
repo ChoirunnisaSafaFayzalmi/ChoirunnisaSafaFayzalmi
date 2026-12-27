@@ -86,11 +86,9 @@
 ### 📊 GitHub Stats & Metrics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChoirunnisaSafaFayzalmi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChoirunnisaSafaFayzalmi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" />
+  <img src="https://streak-stats.demolab.com?user=ChoirunnisaSafaFayzalmi&theme=tokyonight&hide_border=true&background=0D1117" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ChoirunnisaSafaFayzalmi&theme=tokyonight" height="150" />
 </p>
-
----
 
 ### 🤝 Connect with Me
 
