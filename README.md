@@ -8,22 +8,22 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🔭 Current Work</b><br>
-      Working on <a href="https://www.polinescare.my.id/" target="_blank"><b>Polines Care</b></a> (Web Crowdfunding & AI Recommender)
+      <b>🎓 Education & Background</b><br>
+      Informatics Engineering Graduate from <b>Politeknik Negeri Semarang</b> with hands-on internship experience at <b>PT Phapros Tbk</b> & <b>Telkom Indonesia</b>.
     </td>
     <td width="50%" valign="top">
-      <b>🌱 Currently Learning</b><br>
-      Next.js, TypeScript, Cloud Infrastructure, Linux Infrastructure & Figma Prototyping
+      <b>🎯 Focus & Expertise</b><br>
+      Network Engineering, IT Infrastructure & Server Virtualization (Proxmox VE, MicroCloud) — backed by Full-Stack Web Dev & UI/UX Design skills.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>👯 Collaboration</b><br>
-      Open to <a href="https://github.com/ChoirunnisaSafaFayzalmi" target="_blank">Full-Stack Web Development (Next.js/TypeScript) & UI/UX Design</a> projects
+      <b>📜 Certifications</b><br>
+      MikroTik MTCNA • Cisco CCNA • BNSP Network Engineer
     </td>
     <td width="50%" valign="top">
-      <b>💬 Ask Me About</b><br>
-      Network Engineering (MikroTik/Cisco), Linux Server, Next.js & UI/UX Design
+      <b>👯 Collaboration & Opportunities</b><br>
+      Open to full-time roles & collaborations in Network Engineering, SysAdmin, IT Infrastructure, or Full-Stack Web Dev (Next.js/TypeScript).
     </td>
   </tr>
   <tr>
@@ -33,8 +33,6 @@
     </td>
   </tr>
 </table>
-
----
 
 ### 🛠️ Languages & Tools
 
@@ -94,15 +92,15 @@
 
 <p align="left">
   <a href="https://www.nisafayzalmi.my.id/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-nisafayzalmi.my.id-000000?style=flat-square&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=70a5fd" />
   </a>
   <a href="https://www.linkedin.com/in/nisafayzalmi6/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-nisafayzalmi6-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=70a5fd" />
   </a>
   <a href="https://www.instagram.com/nnisachou/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@nnisachou-E4405F?style=flat-square&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-1a1b27?style=for-the-badge&logo=instagram&logoColor=bf91f3" />
   </a>
   <a href="mailto:choirunnisasafa2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-choirunnisasafa2005@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=bf91f3" />
   </a>
 </p>
